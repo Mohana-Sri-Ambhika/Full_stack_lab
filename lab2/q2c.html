@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" name="password" placeholder="Create a password" required><br><br>
+
+        <label>Age:</label>
+        <input type="number" id="age" name="age" min="15" max="100" placeholder="18"><br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <label>Skills/Interests</label>
+        <input type="checkbox" id="html" name="skills" value="HTML">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="skills" value="CSS">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="python" name="skills" value="Python">
+        <label for="python">Python</label><br><br>
+
+        <label>Select Course:</label>
+        <select id="course" name="course">
+            <option value="">-- Choose a Course --</option>
+            <option value="btech">B.Tech / B.E.</option>
+            <option value="bsc">B.Sc Computer Science</option>
+            <option value="bca">BCA</option>
+            <option value="mca">MCA</option>
+        </select><br><br>
+
+        <label>Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30" placeholder="Enter your complete address..."></textarea><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
